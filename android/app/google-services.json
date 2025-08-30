@@ -1,0 +1,62 @@
+{
+  "project_info": {
+    "project_number": "547930449094",
+    "project_id": "nashama-taxi-b9127",
+    "storage_bucket": "nashama-taxi-b9127.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:547930449094:android:f2594ce12f4991702d63c7",
+        "android_client_info": {
+          "package_name": "com.nashama.rider"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "547930449094-ido46hgdd17g862e6vnqjv63l33eahas.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.nashama.rider",
+            "certificate_hash": "b4799e393e7597881c420f4c39f91a693c22d1ba"
+          }
+        },
+        {
+          "client_id": "547930449094-msgkfd0t7l1q8q6ibbklshlnqe2bdv75.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.nashama.rider",
+            "certificate_hash": "d58bfb12a70393074b16090e6266834fd9428e7c"
+          }
+        },
+        {
+          "client_id": "547930449094-4jbr1lj1srvqqckcrm9eebk5lkm2474v.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCG7RtlIVlF_7XuKTneCKzBY3YeLLXqDzE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "547930449094-4jbr1lj1srvqqckcrm9eebk5lkm2474v.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "547930449094-gv3g4c68to8ulekebjs0usg90g98fmf9.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.nashama.rider"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
